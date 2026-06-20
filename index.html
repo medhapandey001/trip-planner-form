@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vacation FORM</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <H1>
+Let's Goooo on a Trip
+</H1>
+<h2>Planning Mode ON</h2>
+<form action="">
+<div>
+<label for="name">Name</label>
+<input type="text" name="Name" id="name" placeholder="ENTER YOUR NAME" required>
+</div> <br>
+<div>
+    <label for="people">Number of People</label>
+    <select name="people" id="people" required>
+        <option value="" disabled selected>Number of people</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+         <option value="4+">4+</option>
+    </select>
+</div>
+<div>
+    <p>Trip type</p>
+    <input id="National" type="radio" name="Trip type" value="National">
+    <label for="National">National</label>
+    <input id="International" type="radio" name="Trip type" Value="International">
+    <label for="International">International</label>
+</div>
+<div>
+    <label for="Checkin">Check In</label>
+    <input type="date" id="Checkin" required>
+    <label for="CheckOut">Check Out</label>
+    <input type="date" id="CheckOut" required>
+</div> <br>
+<div>
+    <label for="Phone">Phone</label>
+    <input type="tel" id="Phone" placeholder="Enter Phone Number" required>
+</div> 
+<div>
+    <label for="age">Age</label>
+    <input type="number" min="1" max="120" id="age" required>
+</div>
+<div>
+    <textarea id="Address" rows="3" placeholder="Add your address"></textarea>
+</div>
+    <div><button type="submit">Plan My Trip</button></div>
+    </form>
+</body>
+</html>
